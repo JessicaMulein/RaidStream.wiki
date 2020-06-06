@@ -18,7 +18,7 @@ Files:      /  /  /  /  /  /  _Raid6A.6
           A  B  C  D  E  F  G  /
           .  .  .  .  .  .  .
           .  .  .  .  .  .  .
-       1: A  B  C  D  E  F  G  ] - A - G are stripes. each A-G group is itself a stripe group
+ 4000000: A  B  C  D  E  F  G  ] - A - G are stripes. each A-G group is itself a stripe group
 offset 0: 0  0  0  0  0  0  0  ] - SUPERBLOCKS
 
 A should be a data stripe

@@ -55,3 +55,4 @@ Links:
 * https://github.com/ypk4/RAID-FlexDPDP
 * https://github.com/ourlifeinkodaks/RAID-Device-driver/blob/master/raid4-test.c
 * https://www.cs.cmu.edu/~guyb/realworld/reedsolomon/reed_solomon_codes.html
+* https://web.eecs.umich.edu/~sugih/courses/eecs489/lectures/27-ErrorControl.pdf

@@ -1,25 +1,27 @@
 The broad goal is something like this
 
 ```
-                  _ Raid6A.0
-                 /  _ Raid6A.1
-                /  /  _ Raid6A.2
-               /  /  /  _ Raid6A.3
-              /  /  /  /  _ Raid6A.4
-             /  /  /  /  /  _ Raid6A.5
-Files:      /  /  /  /  /  /  _Raid6A.6
-          _/ _/ _/ _/ _/ _/ _/
-          G  A  G  A  B  C  F  \
-          F  G  A  B  C  D  E   |
-          E  F  G  A  B  C  D   |
-          D  E  F  G  A  B  C    } Stripe Group
-          C  D  E  F  G  A  B   |
-          B  C  D  E  F  G  A   |
-          A  B  C  D  E  F  G  /
-          .  .  .  .  .  .  .
-          .  .  .  .  .  .  .
- 4000000: A  B  C  D  E  F  G  ] - A - G are stripes. each A-G group is itself a stripe group
-offset 0: 0  0  0  0  0  0  0  ] - SUPERBLOCKS
+Files:                    _ Raid6A.0
+                         /  _ Raid6A.1
+                        /  /  _ Raid6A.2
+                       /  /  /  _ Raid6A.3
+                      /  /  /  /  _ Raid6A.4
+                     /  /  /  /  /  _ Raid6A.5
+                    /  /  /  /  /  /  _Raid6A.6
+        NB        _/ _/ _/ _/ _/ _/ _/  - - - - FS = File Size, BS = Block Size (eg 4000000): FS/BS=NB Num Blocks
+        NB - 1    G  A  G  A  B  C  F  \
+                  F  G  A  B  C  D  E   |
+                  E  F  G  A  B  C  D   |
+                  D  E  F  G  A  B  C    } Stripe Group
+                  C  D  E  F  G  A  B   |
+                  B  C  D  E  F  G  A   |
+        NB - N    A  B  C  D  E  F  G  /
+        .         .  .  .  .  .  .  .
+        .         .  .  .  .  .  .  .
+        1  4000000: A  B  C  D  E  F  G  ] - A - G are stripes. each A-G group is itself a stripe group
+        0        0: 0  0  0  0  0  0  0  ] - SUPERBLOCKS
+        /  \______/
+Block ID  Offset in Bytes
 ```
 
 A should be a data stripe

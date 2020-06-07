@@ -12,7 +12,7 @@ Files:                    _ Raid6A.0
         NB - 1    G  A  G  A  B  C  F  \
                   F  G  A  B  C  D  E   |
                   E  F  G  A  B  C  D   |
-                  D  E  F  G  A  B  C    } Stripe Group
+                  D  E  F  G  A  B  C    } Stripe Group IDs (A-G)
                   C  D  E  F  G  A  B   |
                   B  C  D  E  F  G  A   |
         NB - N    A  B  C  D  E  F  G  /
@@ -24,9 +24,15 @@ Files:                    _ Raid6A.0
 Block ID  Offset in Bytes
 ```
 
-A should be a data stripe
-A-F are likely XOR stripes of A ^ B ^ C.. ^ G ?
-G should be an RS stripe
+Theoretical concept? TODO: Is this data safe?
+# Stripe Group ID
+* A - DATA
+* B - DATA
+* C - DATA
+* D - A ^ B ^ C
+* E - RS(A)
+* F - RS(B)
+* G - E ^ F ?
 
 Blocksize is chosen at 4MB due to hardware and filesystem common findings.
 \# blocks on the each file is file size / blocksize. anything leftover is not counted/used. Each drive will store its actual capacity. Should be able to use at least the smallest common disk and error if not possible. Experimentally hope to add more RS/XOR blocks/algorithms and fill out the extra space with some extra data somehow.

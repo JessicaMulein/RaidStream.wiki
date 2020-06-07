@@ -12,8 +12,8 @@ NB          _/ _/ _/ _/ _/ _/ _/  - -  FS = File Size, BS = Block Size (eg 40000
 NB - 1      G  A  G  A  B  C  F  \
             F  G  A  B  C  D  E   |
             E  F  G  A  B  C  D   |
-            D  E  F  G  A  B  C    } Stripe Group IDs (A-G)
-            C  D  E  F  G  A  B   |
+            D  E  F  G  A  B  C    } Stripe Group  (NG Num Groups)
+            C  D  E  F  G  A  B   |   composed of Stripe IDs (A-G)
             B  C  D  E  F  G  A   |
 NB - N      A  B  C  D  E  F  G  /
 .           .  .  .  .  .  .  .
@@ -22,7 +22,12 @@ NB - N      A  B  C  D  E  F  G  /
 0        0: 0  0  0  0  0  0  0  ] - SUPERBLOCKS
    \______/
       \_ Offset in Bytes
+
+NG (Num Groups) = NB (Num Blocks) / NS (Num Stripes = 7) ?
+
 ```
+
+
 
 Theoretical concept? TODO: Is this data safe?
 # Stripe Group ID

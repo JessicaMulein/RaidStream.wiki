@@ -33,3 +33,12 @@ base offset is 4MB in (row 0 is superblock)
 from there on everything is just % N (= 7 for G)
 Take desired byte offset, convert into integer block number
 which stripe it's on will be block number % N
+
+
+Links:
+* http://raid-recovery-guide.com/raid5-parity.aspx
+* https://www.dataclinic.co.uk/raid-parity-xor/
+* https://www.drdobbs.com/cpp/reed-solomon-error-correction/184410107
+* https://github.com/ypk4/RAID-FlexDPDP
+* https://github.com/ourlifeinkodaks/RAID-Device-driver/blob/master/raid4-test.c
+* https://www.cs.cmu.edu/~guyb/realworld/reedsolomon/reed_solomon_codes.html

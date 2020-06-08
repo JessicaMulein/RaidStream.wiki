@@ -18,7 +18,7 @@ NB - 1      G  A  B  C  D  E  F  \
 NB - N      A  B  C  D  E  F  G  /
 .           .  .  .  .  .  .  .
 .           .  .  .  .  .  .  .
-1  4000000: A  B  C  D  E  F  G  ] - A - G are stripes. each A-G group is itself a stripe group
+1     4000: A  B  C  D  E  F  G  ] - A - G are stripes. each A-G group is itself a stripe group
 0        0: 0  0  0  0  0  0  0  ] - SUPERBLOCKS
    \______/
       \_ Offset in Bytes
@@ -39,7 +39,7 @@ Theoretical concept? TODO: Is this data safe?
 * F - RS(B)
 * G - E ^ F ?
 
-Blocksize is chosen at 4MB due to hardware and filesystem common findings.
+Blocksize is chosen at 4KB due to hardware and filesystem common findings.
 \# blocks on the each file is file size / blocksize. anything leftover is not counted/used. Each drive will store its actual capacity. Should be able to use at least the smallest common disk and error if not possible. Experimentally hope to add more RS/XOR blocks/algorithms and fill out the extra space with some extra data somehow.
 
 base offset is 4MB in (row 0 is superblock)

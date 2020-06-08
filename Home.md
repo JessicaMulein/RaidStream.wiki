@@ -9,7 +9,7 @@ Files:              _ Raid6A.0
   Block ID     /  /  /  /  /  _ Raid6A.5
  /            /  /  /  /  /  /  _Raid6A.6
 NB          _/ _/ _/ _/ _/ _/ _/  - -  FS = File Size, BS = Block Size (eg 4000000): FS/BS=NB Num Blocks
-NB - 1      G  A  G  A  B  C  F  \
+NB - 1      G  A  B  C  D  E  F  \
             F  G  A  B  C  D  E   |
             E  F  G  A  B  C  D   |
             D  E  F  G  A  B  C    } Stripe Group  (NG Num Groups)

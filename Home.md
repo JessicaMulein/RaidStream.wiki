@@ -42,7 +42,7 @@ Theoretical concept? TODO: Is this data safe?
 Blocksize is chosen at 4KB due to hardware and filesystem common findings.
 \# blocks on the each file is file size / blocksize. anything leftover is not counted/used. Each drive will store its actual capacity. Should be able to use at least the smallest common disk and error if not possible. Experimentally hope to add more RS/XOR blocks/algorithms and fill out the extra space with some extra data somehow.
 
-base offset is 4MB in (row 0 is superblock)
+base offset is 4KB in (row 0 is superblock)
 from there on everything is just % N (= 7 for G)
 Take desired byte offset, convert into integer block number
 which stripe it's on will be block number % N

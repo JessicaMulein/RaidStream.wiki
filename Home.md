@@ -56,3 +56,6 @@ Links:
 * https://github.com/ourlifeinkodaks/RAID-Device-driver/blob/master/raid4-test.c
 * https://www.cs.cmu.edu/~guyb/realworld/reedsolomon/reed_solomon_codes.html
 * https://web.eecs.umich.edu/~sugih/courses/eecs489/lectures/27-ErrorControl.pdf
+* Due to the block nature of our device, I have a future hope to implement OFFSystem as a supported algorithm https://en.wikipedia.org/wiki/Owner-Free_File_System
+
+At the end of the project, I hope to have a roughly fstream compatible, seekable, multi-parity support wrapper.
